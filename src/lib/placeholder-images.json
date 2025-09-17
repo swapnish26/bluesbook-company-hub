@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-avatar",
+      "description": "User avatar placeholder",
+      "imageUrl": "https://picsum.photos/seed/user-avatar/200/200",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "company-logo",
+      "description": "Company logo placeholder",
+      "imageUrl": "https://picsum.photos/seed/company-logo/400/400",
+      "imageHint": "logo abstract"
+    },
+    {
+      "id": "company-banner",
+      "description": "Company banner placeholder",
+      "imageUrl": "https://picsum.photos/seed/company-banner/1200/400",
+      "imageHint": "office business"
+    }
+  ]
 }
